@@ -1,0 +1,27 @@
+{
+  "name": "playwright-ts-framework",
+  "version": "1.0.0",
+  "description": "Simple scalable Playwright automation framework with TypeScript, POM, UI and API examples.",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test src/tests/ui",
+    "test:api": "npx playwright test src/tests/api",
+    "test:headless": "cross-env PW_HEADLESS=true npx playwright test",
+    "test:headed": "cross-env PW_HEADLESS=false npx playwright test --headed",
+    "test:chromium": "cross-env PW_BROWSER=chromium npx playwright test --project=chromium",
+    "test:chrome": "cross-env PW_BROWSER=chrome PW_HEADLESS=false npx playwright test --project=chrome --headed",
+    "test:firefox": "cross-env PW_BROWSER=firefox npx playwright test --project=firefox",
+    "test:webkit": "cross-env PW_BROWSER=webkit npx playwright test --project=webkit",
+    "test:report": "npx playwright show-report",
+    "show-report": "npx playwright show-report",
+    "postinstall": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "@types/node": "^25.6.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.6.2"
+  }
+}
